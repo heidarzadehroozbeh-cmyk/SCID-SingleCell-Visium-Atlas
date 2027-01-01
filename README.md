@@ -175,13 +175,6 @@ SCID-SingleCell-Visium-Atlas/
 
 ## 5. Software Requirements and Dependencies
 
-### Core Environment
-
-\<p>
-\<img src="[https://img.shields.io/badge/R-4.3%2B-276DC3?style=flat-square](https://img.shields.io/badge/R-4.3%2B-276DC3?style=flat-square)" alt="R">
-\<img src="[https://img.shields.io/badge/RStudio-Compatible-75AADB?style=flat-square](https://img.shields.io/badge/RStudio-Compatible-75AADB?style=flat-square)" alt="RStudio">
-\<img src="[https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-555555?style=flat-square](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-555555?style=flat-square)" alt="Operating Systems">
-\</p>
 
 | Package / Framework                                                | Version target | Primary application                 |
 | ------------------------------------------------------------------ | -------------- | ----------------------------------- |
