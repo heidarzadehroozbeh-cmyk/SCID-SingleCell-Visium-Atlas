@@ -233,9 +233,6 @@ source("scripts/09_cellchat_intercellular_signaling_analysis.R")
 
 # Step 10: Spatial transcriptomics
 source("scripts/10_spatial_visium_morans_i_autocorrelation.R")
-```
-
-**Execution recommendation:** Run each module independently and inspect its output before proceeding to the next stage. This facilitates error tracing, reproducibility and intermediate-result validation.
 
 ---
 
@@ -319,22 +316,6 @@ For reproducibility, users should retain:
 - Analysis parameters and filtering thresholds.
 - Statistical outputs and visualization settings.
 
-Recommended environment documentation:
-
-```r
-# Record R and package versions
-sessionInfo()
-
-# Export session information
-writeLines(
-  capture.output(sessionInfo()),
-  "results/sessionInfo.txt"
-)
-```
-
-The complete analytical workflow is intended to be executed in the documented script order.
-
----
 
 ## 9. Citation
 
