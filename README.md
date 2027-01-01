@@ -419,10 +419,3 @@ Human Genetics | Single-Cell Genomics | Spatial Transcriptomics | Translational 
 
 GitHub: [@heidarzadehroozbeh-cmyk](https://github.com/heidarzadehroozbeh-cmyk)
 
-LinkedIn: [Roozbeh Heidarzadeh-Pilehrood](https://www.linkedin.com/in/roozbeh-heidarzadeh/)
-
----
-
-\<p align="center">   \<b>Integrating cellular resolution with spatial context to understand human hematopoietic dysfunction.\</b> \</p>
-
-\<p align="center">   \<sub>Reproducible computational genomics • Single-cell transcriptomics • Spatial molecular biology\</sub> \</p>
