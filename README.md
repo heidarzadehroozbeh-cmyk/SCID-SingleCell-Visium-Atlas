@@ -14,7 +14,7 @@
   <a href="https://doi.org/10.5281/zenodo.10000000"><img src="[suspicious link removed]" alt="DOI"></a>
   <img src="https://img.shields.io/badge/R-%3E%3D4.3.0-276DC3?style=flat-square" alt="R Version">
   <img src="https://img.shields.io/badge/Seurat-v5-4B8BBE?style=flat-square" alt="Seurat v5">
-  <img src="https://github.com/pardeike/harmony" alt="Harmony V2.4.3">
+  <img src="https://github.com/pardeike/harmony" alt="Harmony V2">
   <img src="[suspicious link removed]" alt="DESeq2">
   <img src="https://img.shields.io/badge/CellChat-v2-8A2BE2?style=flat-square" alt="CellChat v2">
   <img src="[suspicious link removed]" alt="SpatialDWLS">
