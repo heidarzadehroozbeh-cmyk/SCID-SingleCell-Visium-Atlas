@@ -197,33 +197,6 @@ SCID-SingleCell-Visium-Atlas/
 | [GEOquery](https://bioconductor.org/packages/GEOquery)             | Bioconductor   | GEO data retrieval                  |
 | [ggplot2](https://ggplot2.tidyverse.org/)                          | CRAN           | Statistical visualization           |
 
-Additional dependencies are installed and managed through the environment setup script.
-
-### Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas.git
-
-cd SCID-SingleCell-Visium-Atlas
-```
-
-Open R or RStudio and initialize the project:
-
-```r
-options(
-  scid.base_dir = getwd()
-)
-
-source(
-  "scripts/00_environment_setup_and_dependencies.R"
-)
-```
-
-The setup script is responsible for checking and installing the required CRAN and Bioconductor dependencies.
-
-**Note:** CellChat v2 and spatialDWLS may require installation from their respective GitHub repositories. Their installation procedures should be handled separately where necessary.
 
 ---
 
