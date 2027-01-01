@@ -1,6 +1,19 @@
 # 🔬 Deciphering Human B-Lymphopoiesis Arrest and HSPC Expansion in SCID: An Integrative Single-Cell & Spatial Transcriptomic Atlas
 
-<p align="center"> <a href="https://opensource.org/licenses/MIT"></a> <a href="https://doi.org/10.5281/zenodo.XXXXXXX"></a> <a href="https://www.r-project.org/"></a> <a href="https://satijalab.org/seurat/"></a> <a href="https://github.com/immunogenomics/harmony"></a> <a href="https://bioconductor.org/packages/DESeq2"></a> <a href="https://github.com/sqjin/CellChat"></a> <a href="https://bioconductor.org/packages/SpatialExperiment"></a> <a href="https://www.tidyverse.org/"></a> <a href="https://r-datatable.com"></a> <a href="https://bioconductor.org/packages/ComplexHeatmap"></a> <a href="https://bioconductor.org/packages/GEOquery"></a></p>
+<p align="center">
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <a href="https://doi.org/10.5281/zenodo.XXXXXXX"><img src="[suspicious link removed]" alt="DOI"></a>
+  <a href="https://www.r-project.org/"><img src="[suspicious link removed]" alt="R version"></a>
+  <a href="https://satijalab.org/seurat/"><img src="[suspicious link removed]" alt="Seurat v5"></a>
+  <a href="https://github.com/immunogenomics/harmony"><img src="[suspicious link removed]" alt="Harmony"></a>
+  <a href="https://bioconductor.org/packages/DESeq2"><img src="[suspicious link removed]" alt="DESeq2"></a>
+  <a href="https://github.com/sqjin/CellChat"><img src="[suspicious link removed]" alt="CellChat v2"></a>
+  <a href="https://bioconductor.org/packages/SpatialExperiment"><img src="[suspicious link removed]" alt="SpatialDWLS"></a>
+  <a href="https://www.tidyverse.org/"><img src="[suspicious link removed]" alt="tidyverse"></a>
+  <a href="https://r-datatable.com"><img src="[suspicious link removed]" alt="data.table"></a>
+  <a href="https://bioconductor.org/packages/ComplexHeatmap"><img src="[suspicious link removed]" alt="ComplexHeatmap"></a>
+  <a href="https://bioconductor.org/packages/GEOquery"><img src="[suspicious link removed]" alt="GEOquery"></a>
+</p>
 
 ---
 
