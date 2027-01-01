@@ -4,17 +4,6 @@
   <img src="docs/graphical_abstract_scid_progenitor_arrest_v2.png" alt="SCID Single-Cell and Spatial Transcriptomic Atlas" width="900"/>
   ---
 
-## 🏷 Badges
-
-![R](https://img.shields.io/badge/R-%3E%3D4.2-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-ElasticNet%20%7C%20RF%20%7C%20XGBoost-purple)
-![Platform](https://img.shields.io/badge/platform-GEO%20GPL570-orange)
-![Transcriptomics](https://img.shields.io/badge/data-Transcriptomics-blue)
-![Reproducibility](https://img.shields.io/badge/Reproducible-Yes-brightgreen)
-![Status](https://img.shields.io/badge/manuscript-under%20review-yellow)
-![License](https://img.shields.io/badge/license-MIT-green)
-
----
 
 # 🔬 Overview
   
