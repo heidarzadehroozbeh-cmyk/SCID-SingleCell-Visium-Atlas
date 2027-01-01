@@ -11,34 +11,10 @@
   <a href="https://github.com/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas/network/members"><img src="https://img.shields.io/github/forks/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas?style=flat-square&color=blue" alt="GitHub Forks"></a>
   <a href="https://github.com/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas/issues"><img src="https://img.shields.io/github/issues/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas?style=flat-square&color=orange" alt="GitHub Issues"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License"></a>
-  <img src="[suspicious link removed]" alt="DOI">
-  <img src="https://img.shields.io/badge/R-%3E%3D4.3.0-276DC3?style=flat-square" alt="R Version">
-  <img src="https://img.shields.io/badge/Seurat-v5-4B8BBE?style=flat-square" alt="Seurat v5">
-  <img src="[suspicious link removed]" alt="Harmony">
-  <img src="[suspicious link removed]" alt="DESeq2">
-  <img src="https://img.shields.io/badge/CellChat-v2-8A2BE2?style=flat-square" alt="CellChat v2">
-  <img src="[suspicious link removed]" alt="SpatialDWLS">
-  <img src="https://img.shields.io/badge/Analysis-Single--Cell%20%26%20Spatial-008B8B?style=flat-square" alt="Analysis">
-  <img src="https://img.shields.io/badge/Manuscript-Under%20Review-orange?style=flat-square" alt="Manuscript Status">
-</p>
-
-# 🔬 Deciphering Human B-Lymphopoiesis Arrest and HSPC Expansion in SCID
-
-### 🧬 An Integrative Single-Cell and Spatial Transcriptomic Atlas
-
-<p align="center">
-  <img src="docs/graphical_abstract_scid_progenitor_arrest_v2.png" alt="SCID Single-Cell and Spatial Transcriptomic Atlas" width="900"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas/stargazers"><img src="https://img.shields.io/github/stars/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas?style=flat-square&color=E3B341" alt="GitHub Stars"></a>
-  <a href="https://github.com/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas/network/members"><img src="https://img.shields.io/github/forks/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas?style=flat-square&color=blue" alt="GitHub Forks"></a>
-  <a href="https://github.com/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas/issues"><img src="https://img.shields.io/github/issues/heidarzadehroozbeh-cmyk/SCID-SingleCell-Visium-Atlas?style=flat-square&color=orange" alt="GitHub Issues"></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License"></a>
   <a href="https://doi.org/10.5281/zenodo.10000000"><img src="[suspicious link removed]" alt="DOI"></a>
   <img src="https://img.shields.io/badge/R-%3E%3D4.3.0-276DC3?style=flat-square" alt="R Version">
   <img src="https://img.shields.io/badge/Seurat-v5-4B8BBE?style=flat-square" alt="Seurat v5">
-  <img src="[suspicious link removed]" alt="Harmony">
+  <img src="https://github.com/pardeike/harmony" alt="Harmony V2.4.3">
   <img src="[suspicious link removed]" alt="DESeq2">
   <img src="https://img.shields.io/badge/CellChat-v2-8A2BE2?style=flat-square" alt="CellChat v2">
   <img src="[suspicious link removed]" alt="SpatialDWLS">
@@ -46,7 +22,6 @@
   <img src="https://img.shields.io/badge/Manuscript-Under%20Review-orange?style=flat-square" alt="Manuscript Status">
 </p>
 
----
 
 ---
 
