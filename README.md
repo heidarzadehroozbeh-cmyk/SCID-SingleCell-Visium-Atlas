@@ -1,5 +1,3 @@
-
-```markdown
 # 🔬 Integrative Single-Cell and Spatial Transcriptomics Reveal BACH2 Depletion and SPINK2-Associated Progenitor Arrest in Human Severe Combined Immunodeficiency
 
 <p align="center">
