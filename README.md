@@ -1,6 +1,6 @@
-# 🔬 Deciphering Human B-Lymphopoiesis Arrest and HSPC Expansion in SCID
 
-### 🧬 An Integrative Single-Cell and Spatial Transcriptomic Atlas
+```markdown
+# 🔬 Integrative Single-Cell and Spatial Transcriptomics Reveal BACH2 Depletion and SPINK2-Associated Progenitor Arrest in Human Severe Combined Immunodeficiency
 
 <p align="center">
   <img src="docs/graphical_abstract_scid_progenitor_arrest_v2.png" alt="SCID Single-Cell and Spatial Transcriptomic Atlas" width="900"/>
@@ -13,15 +13,27 @@
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License"></a>
   <a href="https://doi.org/10.5281/zenodo.10000000"><img src="[suspicious link removed]" alt="DOI"></a>
   <img src="https://img.shields.io/badge/R-%3E%3D4.3.0-276DC3?style=flat-square" alt="R Version">
-  <img src="https://img.shields.io/badge/Seurat-v5-4B8BBE?style=flat-square" alt="Seurat v5">
-  <img src="https://github.com/pardeike/harmony" alt="Harmony V2">
-  <img src="[suspicious link removed]" alt="DESeq2">
-  <img src="https://img.shields.io/badge/CellChat-v2-8A2BE2?style=flat-square" alt="CellChat v2">
+  <img src="[suspicious link removed]" alt="Seurat v4.3.0">
+  <img src="[suspicious link removed]" alt="Harmony v0.1.1">
+  <img src="[suspicious link removed]" alt="DESeq2 v1.38.0">
+  <img src="[suspicious link removed]" alt="CellChat v1.6.0">
+  <img src="[suspicious link removed]" alt="Scanpy v1.9.1">
   <img src="[suspicious link removed]" alt="SpatialDWLS">
-  <img src="https://img.shields.io/badge/Analysis-Single--Cell%20%26%20Spatial-008B8B?style=flat-square" alt="Analysis">
   <img src="https://img.shields.io/badge/Manuscript-Under%20Review-orange?style=flat-square" alt="Manuscript Status">
 </p>
 
+---
+
+| Icon | Package / Tool | Manuscript Version | Analytical Application |
+| :---: | :--- | :--- | :--- |
+| 🧪 | **R Environment** | `>= 4.3.0` | Statistical & Computational Pipeline Engine |
+| 🧬 | **Seurat** | `v4.3.0` | QC Filtering, SCTransform Normalization & Clustering |
+| 🐍 | **Scanpy** | `v1.9.1` | Single-Cell Preprocessing Benchmark |
+| 🔄 | **Harmony** | `v0.1.1` | Multi-Donor Batch Effect Integration (\\(C1, C2, P1, P2\\)) |
+| 📊 | **DESeq2** | `v1.38.0` | Donor-Level Pseudobulk Differential Expression (\\(N=4\\)) |
+| 💬 | **CellChat** | `v1.6.0` | Intercellular Ligand-Receptor Communication Networks |
+| 📍 | **SpatialDWLS** | `Visium` | Spatial Spot Cell-Type Deconvolution |
+| 📈 | **pROC** | `v1.18.0` | GTEx Tissue Specificity ROC Curve Evaluation |
 
 ---
 
